@@ -2935,7 +2935,7 @@
       }
     }
   },
-  "generated_at": "2026-12-31T21:09:48.768761+00:00",
+  "generated_at": "2027-01-01T21:32:24.024282+00:00",
   "other_bucket": "OtherSports",
   "repo": "yufeifu/git-sweaty",
   "source": "strava",
@@ -2965,6 +2965,7 @@
   "week_start": "monday",
   "years": [
     2025,
-    2026
+    2026,
+    2027
   ]
 }
